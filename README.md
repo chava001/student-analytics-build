@@ -8,3 +8,26 @@ This project uses the Open University Learning Analytics Dataset (OULAD) to expl
 ## Getting the data
 
 Download [OULAD from UCI](https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset) and extract the files into `data/raw/oulad/`.
+
+## First-week activity and later withdrawal
+
+Among 28,862 eligible course registrations, 31.67% of registrations with zero
+recorded first-week clicks later withdrew, compared with 20.82% of those with
+at least one click. The difference was 10.85 percentage points.
+
+| Recorded clicks during days 0–6 | Eligible registrations | Later withdrawals | Withdrawal rate |
+|---|---:|---:|---:|
+| Zero clicks | 5,658 | 1,792 | 31.67% |
+| At least one click | 23,204 | 4,832 | 20.82% |
+
+The comparison includes students registered by course day 0 who were still
+enrolled after day 6. Each registration represents one student in one course
+offering. Withdrawals with an unknown date were excluded because their timing
+could not be established.
+
+Zero clicks identified a group with a higher withdrawal rate. An outreach rule
+based on zero clicks alone would have flagged only 1,792 of the 6,624 later
+withdrawals (27.1%). Most later withdrawals occurred among students who had
+already clicked at least once.
+
+[View the Snowflake SQL](sql/analytics/first_week_activity_withdrawal.sql)
