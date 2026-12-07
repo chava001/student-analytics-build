@@ -31,3 +31,9 @@ withdrawals (27.1%). Most later withdrawals occurred among students who had
 already clicked at least once.
 
 [View the Snowflake SQL](sql/analytics/first_week_activity_withdrawal.sql)
+
+![Later withdrawal rates for registrations with zero clicks and at least one click in the first week, across 22 course offerings](reports/first-week-activity.png)
+
+In 20 of 22 course offerings, registrations with zero first-week clicks had a higher later withdrawal rate. The largest gap was in FFF / 2014J, where 53.70% of the zero-click group later withdrew, compared with 24.29% of those with at least one click.
+
+[Download the Power BI report](reports/Student%20Analytics.pbix) · [View the offering-level SQL](sql/analytics/first_week_activity_withdrawal_by_offering.sql)
