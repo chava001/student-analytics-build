@@ -1,4 +1,19 @@
-﻿# Student Engagement and Course Withdrawal Analysis
+﻿## Explore the report
+
+[Download the Power BI report](reports/Student%20Analytics.pbix) and open it in Power BI Desktop. The saved report includes the imported data for all three pages.
+
+- **Enrollment Overview** — Select a course offering to see its registrations, withdrawals, and withdrawal rate.
+- **First-week Activity** — Compare later withdrawal rates for registrations with zero recorded clicks and those with at least one click during days 0–6.
+- **Academic Performance** — Select a course offering and assessment type to see its average recorded score and the number of scores behind it.
+
+## Validate the results
+
+After loading the OULAD data into Snowflake and creating the analytics views, run
+[the report validation query](sql/validation/validate_report_views.sql).
+For this dataset, the expected result is one `PASS` row per report page.
+
+
+# Student Engagement and Course Withdrawal Analysis
 
 This project uses the Open University Learning Analytics Dataset (OULAD) to explore two questions:
 
