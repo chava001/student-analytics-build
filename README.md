@@ -51,3 +51,19 @@ already clicked at least once.
 In 20 of 22 course offerings, registrations with zero first-week clicks had a higher later withdrawal rate. The largest gap was in FFF / 2014J, where 53.70% of the zero-click group later withdrew, compared with 24.29% of those with at least one click.
 
 [Download the Power BI report](reports/Student%20Analytics.pbix) · [View the offering-level SQL](sql/analytics/first_week_activity_withdrawal_by_offering.sql)
+
+
+## Academic performance
+
+The average recorded assessment score was **75.80 out of 100** across
+**173,739 scored results**. Each recorded score contributes equally.
+Of the 173,912 student assessment results, 173 had a missing score and
+were excluded from the average.
+
+![Academic Performance report showing average scores and scored result counts by course offering and assessment type](reports/academic-performance.png)
+
+For example, in AAA / 2013J, tutor-marked assessments averaged **69.43**
+across **1,631 scored results**. The exam for that offering had no
+recorded results, so its average is shown as blank.
+
+[View the Snowflake SQL](sql/analytics/create_assessment_performance_view.sql)
