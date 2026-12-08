@@ -1,4 +1,13 @@
-﻿## Explore the report
+﻿# Student Engagement and Course Withdrawal Analysis
+
+I used Snowflake SQL and Power BI to analyze 28,862 eligible course registrations. The later withdrawal rate was 10.85 percentage points higher for registrations with no recorded first-week clicks than for those with at least one click.
+
+This project uses the Open University Learning Analytics Dataset (OULAD) to explore two questions:
+
+- Which course offerings had the highest withdrawal rates?
+- How did early online activity differ between students who withdrew and those who completed a course?
+
+## Explore the report
 
 [Download the Power BI report](reports/Student%20Analytics.pbix) and open it in Power BI Desktop. The saved report includes the imported data for all three pages.
 
@@ -11,14 +20,6 @@
 After loading the OULAD data into Snowflake and creating the analytics views, run
 [the report validation query](sql/validation/validate_report_views.sql).
 For this dataset, the expected result is one `PASS` row per report page.
-
-
-# Student Engagement and Course Withdrawal Analysis
-
-This project uses the Open University Learning Analytics Dataset (OULAD) to explore two questions:
-
-- Which course offerings had the highest withdrawal rates?
-- How did early online activity differ between students who withdrew and those who completed a course?
 
 ## Getting the data
 
