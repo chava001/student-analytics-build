@@ -9,6 +9,20 @@ This project uses the Open University Learning Analytics Dataset (OULAD) to expl
 
 Download [OULAD from UCI](https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset) and extract the files into `data/raw/oulad/`.
 
+
+## Enrollment overview
+
+Across 22 course offerings, 10,156 of 32,593 registrations ended in withdrawal (31.16%).
+Each registration represents one student in one course offering.
+
+![Enrollment overview showing registration totals, withdrawals, and withdrawal rates by course offering](reports/enrollment-overview.png)
+
+CCC / 2014B had the highest withdrawal rate (46.38%, or 898 of 1,936 registrations).
+CCC / 2014J had more withdrawals (1,077), but its larger enrollment of 2,498 brought its rate to 43.11%.
+
+[View the SQL for this report page](sql/analytics/course_withdrawal_rates.sql)
+
+
 ## First-week activity and later withdrawal
 
 Among 28,862 eligible course registrations, 31.67% of registrations with zero
